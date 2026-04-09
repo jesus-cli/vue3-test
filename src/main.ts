@@ -1,7 +1,7 @@
 import { createApp } from 'vue'
 import './style.css'
 import App from './App.vue'
-
-console.log(1212);
-
+import router from "../router/router"
+console.log(router());
+router()
 createApp(App).mount('#app')
